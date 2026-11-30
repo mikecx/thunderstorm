@@ -47,7 +47,7 @@
     "@changesets/cli": "^3.0.2",
     "@types/node": "^26.6.6",
     "eslint": "^10.15.0",
-    "eslint-config-prettier": "^10.1.8",
+    "eslint-config-prettier": "^10.1.9",
     "knex": "^3.1.0",
     "prettier": "^3.9.10",
     "sqlite3": "^6.0.1",
